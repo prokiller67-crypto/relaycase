@@ -47,7 +47,8 @@ if [[ ! -f "$backend/models/.ready" ]]; then
 fi
 "$MEKO_BIN" start
 for i in {1..90}; do
-  if "$MEKO_BIN" status | grep -q 'Context engine.*ready';then
+  # Read the full status so a closed pipe cannot turn a ready service into a failed check.
+  if "$MEKO_BIN" status | grep 'Context engine.*ready' >/dev/null; then
     if [[ ! -f .env ]];then npm run connect; fi
     npm run seed
     echo 'Ready. Run npm run build && npm start'
