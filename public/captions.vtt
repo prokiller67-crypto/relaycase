@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.700
+A video export is stuck at 99%.
+
+00:00:03.800 --> 00:00:07.950
+Yesterday, another agent solved what sounds like the same problem.
+
+00:00:08.100 --> 00:00:09.950
+Should we reuse the fix?
+
+00:00:10.200 --> 00:00:13.550
+This is Relaycase, running with Meko on a local machine.
+
+00:00:13.700 --> 00:00:16.000
+Mara is using Frameflow version 4.
+
+00:00:16.150 --> 00:00:19.550
+Finn searches shared memory, finds no approved answer,
+
+00:00:19.560 --> 00:00:21.440
+and hands the ticket to Iris.
+
+00:00:21.850 --> 00:00:23.900
+Iris checks the support manual.
+
+00:00:24.000 --> 00:00:28.320
+A render was interrupted, so she suggests rebuilding the render index.
+
+00:00:28.500 --> 00:00:32.500
+A human reviews the reply before it goes into memory.
+
+00:00:33.000 --> 00:00:35.750
+Now Kit opens a different conversation.
+
+00:00:35.900 --> 00:00:39.690
+The wording has changed, but the cause and the version match.
+
+00:00:39.800 --> 00:00:41.950
+Finn retrieves the approved fix.
+
+00:00:42.050 --> 00:00:44.840
+We can trace it back to Mara’s ticket.
+
+00:00:45.200 --> 00:00:46.250
+Here’s the catch.
+
+00:00:46.260 --> 00:00:50.310
+Adair also gets stuck at 99%, but uses version 5.
+
+00:00:50.420 --> 00:00:53.000
+Relaycase blocks the old fix.
+
+00:00:53.160 --> 00:00:57.000
+This time, Iris recommends switching to the software encoder.
+
+00:00:57.600 --> 00:01:00.050
+We ran 48 synthetic tickets twice.
+
+00:01:00.150 --> 00:01:04.140
+With Meko memory, 32 avoided a second specialist review.
+
+00:01:04.250 --> 00:01:07.610
+Every suggestion matched the version-specific answer key.
+
+00:01:07.680 --> 00:01:10.570
+Open the benchmark to inspect each decision,
+
+00:01:10.580 --> 00:01:14.090
+including the ones where remembering the wrong fix would have made things worse.

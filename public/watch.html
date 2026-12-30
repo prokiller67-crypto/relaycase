@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Relaycase | 75-second walkthrough</title>
+    <link rel="icon" href="mark.svg" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #172540;
+        background: #f1f5fb;
+        font-family: system-ui, sans-serif;
+      }
+      main {
+        max-width: 1150px;
+        padding: 24px;
+        margin: auto;
+      }
+      header,
+      footer,
+      a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      header {
+        justify-content: space-between;
+        margin-bottom: 20px;
+      }
+      header a:first-child {
+        font-size: 23px;
+        color: #18263d;
+        letter-spacing: -1px;
+      }
+      a {
+        font-size: 14px;
+        color: #1a49c0;
+        text-decoration: none;
+        font-weight: 650;
+      }
+      video {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16/9;
+        border-radius: 12px;
+        background: #142641;
+        box-shadow: 0 6px 30px #18263d20;
+      }
+      footer {
+        margin-top: 22px;
+        gap: 18px;
+      }
+      p {
+        color: #485977;
+        font-size: 15px;
+        line-height: 1.55;
+        max-width: 770px;
+        margin: 20px 0 10px;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      a.play {
+        background: #2054dc;
+        color: #fff;
+        border-radius: 8px;
+        padding: 10px 14px;
+      }
+      h1 {
+        font-size: clamp(19px, 3vw, 27px);
+        letter-spacing: -0.7px;
+        margin: 26px 0 0;
+      }
+      @media (max-width: 550px) {
+        main {
+          padding: 14px;
+        }
+        header a:first-child {
+          font-size: 19px;
+        }
+        header a.play {
+          padding: 9px;
+        }
+        header {
+          gap: 6px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <a href="./"><img alt="" src="mark.svg" width="32" />Relaycase</a
+        ><a class="play" href="./">Try the inbox ↗</a>
+      </header>
+      <video
+        controls
+        playsinline
+        preload="metadata"
+        poster="desk.jpg"
+        aria-label="Relaycase demo with English narration and open captions"
+      >
+        <source src="demo.mp4" type="video/mp4" />
+        <track src="captions.vtt" label="English" kind="captions" srclang="en" />
+        <a href="demo.mp4">Download the video</a>
+      </video>
+      <h1>When should a support agent reuse a fix?</h1>
+      <p>
+        Follow three synthetic tickets through Meko Local in 75 seconds. A reviewer approves the first
+        answer, a new agent retrieves it, and a version change rules it out for the third customer.
+      </p>
+      <footer>
+        <a href="https://github.com/prokiller67-crypto/relaycase">Source & setup ↗</a
+        ><a href="./Relaycase-pitch.pptx">Pitch deck</a><a href="./demo.mp4" download>Download MP4</a>
+      </footer>
+    </main>
+  </body>
+</html>
